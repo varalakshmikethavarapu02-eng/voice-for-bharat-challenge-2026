@@ -336,7 +336,7 @@ For deeper documentation on each part, see:
 
 **VyapaarMitra** was built as part of the **10 Days of Voice Agents — #VoiceForBharat Edition** challenge.
 
-[Read the full story](BLOG_LINK_HERE) on how we designed, developed, and deployed this voice agent.
+[Read the full story](https://dev.to/varalakshmikethavarapu02eng/id-never-finished-a-project-before-then-i-built-a-voice-agent-that-calls-people-4589) on how we designed, developed, and deployed this voice agent.
 
 Special thanks to **[Murf Falcon](https://murf.ai/falcon)** for providing the ultra-low-latency, high-fidelity streaming Text-to-Speech API that powers our voices (**Anisha** and **Samar**), making conversational voice interfaces accessible and human-like for local commerce.
 
