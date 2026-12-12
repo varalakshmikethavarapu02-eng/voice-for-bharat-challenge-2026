@@ -466,7 +466,9 @@ class Assistant(Agent):
         return f"Successfully created escalation. Reference ID: {reference_id}. Someone from the team will follow up, usually within a few hours — I can't guarantee an immediate reply."
 
 
-server = AgentServer()
+# Limit idle job processes: each loads Silero VAD + turn detector (~300MB+),
+# and the default (one per CPU core) exceeds the 1GB memory limit on Railway.
+server = AgentServer(num_idle_processes=1)
 
 
 def prewarm(proc: JobProcess):
