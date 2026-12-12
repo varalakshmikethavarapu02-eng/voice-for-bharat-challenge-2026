@@ -75,6 +75,7 @@ USER appuser
 WORKDIR /app
 
 # Run the AgentServer using UV
+RUN uv run src/agent.py download-files
 CMD ["uv", "run", "src/agent.py", "start"]
 
 # Run the AgentServer using UV
